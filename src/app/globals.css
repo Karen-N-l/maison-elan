@@ -1,26 +1,78 @@
+
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8f4ef;
+  --foreground: #49342f;
+  --cream: #f8f4ef;
+  --white: #ffffff;
+  --black: #49342f;
+  --taupe: #b9a18e;
+  --muted: #89766d;
+  --border: #eadbd5;
+  --blush: #f5e7e3;
+  --rose: #e8b7b1;
+  --terracotta: #c98576;
+  --cocoa: #49342f;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-cream: var(--cream);
+  --color-white: var(--white);
+  --color-black: var(--black);
+  --color-taupe: var(--taupe);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-blush: var(--blush);
+  --color-rose: var(--rose);
+  --color-terracotta: var(--terracotta);
+  --color-cocoa: var(--cocoa);
+
   --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-cormorant);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: #e8b7b1;
+  color: #49342f;
 }
